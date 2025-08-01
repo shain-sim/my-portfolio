@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Design & Language Studies</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Portfolio</h2>
+            </div>
+            <div class="nav-menu">
+                <div class="language-selector">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ko">KO</button>
+                    <button class="lang-btn" data-lang="ja">JA</button>
+                </div>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title" data-en="Design & Language Studies" data-ko="디자인 & 언어학" data-ja="デザイン＆言語学">
+                    Design & Language Studies
+                </h1>
+                <p class="hero-subtitle" data-en="Creative designer with expertise in multimedia production and multilingual communication" data-ko="멀티미디어 제작과 다국어 소통에 특화된 크리에이티브 디자이너" data-ja="マルチメディア制作と多言語コミュニケーションに特化したクリエイティブデザイナー">
+                    Creative designer with expertise in multimedia production and multilingual communication
+                </p>
+                <div class="hero-buttons">
+                    <a href="about.html" class="btn btn-primary" data-en="About Me" data-ko="소개" data-ja="自己紹介">About Me</a>
+                    <a href="#contact" class="btn btn-secondary" data-en="Contact Me" data-ko="연락하기" data-ja="お問い合わせ">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-en="About Me" data-ko="소개" data-ja="自己紹介">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-en="I am a dual major in Design and Practical Foreign Languages (English), with proficiency in English and Japanese. I specialize in video editing using Adobe Premiere Pro and have created promotional videos for cafes and instructional content." data-ko="저는 디자인학부와 실용 외국어(영어) 학부 복수 전공으로, 영어와 일본어에 능통합니다. Adobe Premiere Pro를 활용한 영상 편집을 전문으로 하며, 카페 홍보 영상과 교육 콘텐츠를 제작해왔습니다." data-ja="私はデザイン学部と実用外国語（英語）学部の複数専攻で、英語と日本語に堪能です。Adobe Premiere Proを活用した動画編集を専門とし、カフェのプロモーション動画や教育コンテンツを制作してきました。">
+                        I am a dual major in Design and Practical Foreign Languages (English), with proficiency in English and Japanese. I specialize in video editing using Adobe Premiere Pro and have created promotional videos for cafes and instructional content.
+                    </p>
+                    <div class="skills">
+                        <h3 data-en="Skills" data-ko="기술" data-ja="スキル">Skills</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Adobe Premiere Pro</span>
+                            <span class="skill-tag">Video Editing</span>
+                            <span class="skill-tag">Web Design</span>
+                            <span class="skill-tag">Multilingual</span>
+                            <span class="skill-tag">Content Creation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="profile-image">
+                        <img src="./profile-image.jpg" alt="프로필 이미지" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience">
+        <div class="container">
+            <h2 class="section-title" data-en="Experience" data-ko="경험" data-ja="経験">Experience</h2>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 data-en="Video Production" data-ko="영상 제작" data-ja="動画制作">Video Production</h3>
+                    <p data-en="Created promotional videos and instructional content for cafes and businesses" data-ko="카페와 기업을 위한 홍보 영상 및 교육 콘텐츠 제작" data-ja="カフェや企業向けのプロモーション動画と教育コンテンツ制作">
+                        Created promotional videos and instructional content for cafes and businesses
+                    </p>
+                </div>
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 data-en="Design Projects" data-ko="디자인 프로젝트" data-ja="デザインプロジェクト">Design Projects</h3>
+                    <p data-en="Developed creative design solutions with focus on user experience" data-ko="사용자 경험에 중점을 둔 창의적 디자인 솔루션 개발" data-ja="ユーザーエクスペリエンスに重点を置いたクリエイティブデザインソリューション開発">
+                        Developed creative design solutions with focus on user experience
+                    </p>
+                </div>
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 data-en="Multilingual Content" data-ko="다국어 콘텐츠" data-ja="多言語コンテンツ">Multilingual Content</h3>
+                    <p data-en="Produced content in English, Korean, and Japanese for global audiences" data-ko="글로벌 시청자를 위한 영어, 한국어, 일본어 콘텐츠 제작" data-ja="グローバル視聴者向けの英語、韓国語、日本語コンテンツ制作">
+                        Produced content in English, Korean, and Japanese for global audiences
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-en="Contact" data-ko="연락처" data-ja="お問い合わせ">Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>shainwith@gmail.com</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                            <span data-en="Instagram" data-ko="인스타그램" data-ja="インスタグラム">Instagram</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                            <span data-en="YouTube" data-ko="유튜브" data-ja="ユーチューブ">YouTube</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-en="Notion" data-ko="노션" data-ja="ノーション">Notion</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                            <span data-en="GitHub" data-ko="깃허브" data-ja="ギットハブ">GitHub</span>
+                        </a>
+                        <a href="#" class="social-link naver-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16.273 12.845L7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727v12.845z"/>
+                            </svg>
+                            <span data-en="Naver Blog" data-ko="네이버 블로그" data-ja="ネイバーブログ">Naver Blog</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
